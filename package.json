@@ -1,0 +1,23 @@
+{
+  "name": "smart-restaurant-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.70.0"
+  },
+  "devDependencies": {
+    "rollup": "npm:@rollup/wasm-node@4.70.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=shared && npm run build --workspace=server && npm run build --workspace=client",
+    "typecheck": "npm run build --workspace=shared && npm run typecheck --workspace=shared && npm run typecheck --workspace=server && npm run typecheck --workspace=client",
+    "test": "npm run test --workspace=shared && npm run test --workspace=server && npm run test --workspace=client"
+  }
+}
