@@ -1,5 +1,5 @@
 # 🍽️ Smart Restaurant Management System
-
+🌐 **Live Website:** [Open Smart Restaurant Management System](https://smart-restaurant-management-system-flax.vercel.app/)
 ### A Modern, Offline-First Restaurant Management & Dine-In Ordering Platform
 
 <p align="center">
